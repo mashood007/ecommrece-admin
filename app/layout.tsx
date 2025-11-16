@@ -6,8 +6,8 @@ import { Providers } from "./providers";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Perfume Admin Panel",
-  description: "Admin panel for perfume ecommerce",
+  title: "E-Commerce Admin Panel",
+  description: "Admin panel for e-commerce store management",
 };
 
 export default function RootLayout({

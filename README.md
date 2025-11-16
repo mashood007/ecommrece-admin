@@ -1,6 +1,6 @@
-# Perfume Admin Panel
+# E-Commerce Admin Panel
 
-A modern admin panel for managing perfume ecommerce products built with Next.js 14, PostgreSQL, Prisma, and Tailwind UI.
+A modern admin panel for managing e-commerce products built with Next.js 14, PostgreSQL, Prisma, and Tailwind UI.
 
 ## Features
 
@@ -46,7 +46,7 @@ Create a `.env` file in the root directory:
 
 ```env
 # Database
-DATABASE_URL="postgresql://username:password@localhost:5432/perfume_admin?schema=public"
+DATABASE_URL="postgresql://username:password@localhost:5432/ecommerce_admin?schema=public"
 
 # NextAuth
 NEXTAUTH_URL="http://localhost:3000"

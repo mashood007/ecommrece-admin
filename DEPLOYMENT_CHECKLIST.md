@@ -14,7 +14,7 @@ Use this checklist when deploying your admin panel to production with Vercel Blo
 - [ ] Log in to [Vercel Dashboard](https://vercel.com/dashboard)
 - [ ] Navigate to **Storage** tab
 - [ ] Click **Create Database** → Select **Blob**
-- [ ] Name your store (e.g., "perfume-admin-images")
+- [ ] Name your store (e.g., "ecommerce-admin-images")
 - [ ] Select region closest to your users
 - [ ] Click **Create**
 

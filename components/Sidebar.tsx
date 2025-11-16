@@ -86,7 +86,7 @@ export default function Sidebar({ sidebarOpen, setSidebarOpen }: SidebarProps) {
                 <div className="flex grow flex-col gap-y-5 overflow-y-auto bg-white px-6 pb-2">
                   <div className="flex h-16 shrink-0 items-center">
                     <h1 className="text-xl font-bold text-indigo-600">
-                      Perfume Admin
+                      E-Commerce Admin
                     </h1>
                   </div>
                   <nav className="flex flex-1 flex-col">
@@ -142,7 +142,7 @@ export default function Sidebar({ sidebarOpen, setSidebarOpen }: SidebarProps) {
         <div className="flex grow flex-col gap-y-5 overflow-y-auto border-r border-gray-200 bg-white px-6">
           <div className="flex h-16 shrink-0 items-center">
             <h1 className="text-xl font-bold text-indigo-600">
-              Perfume Admin
+              E-Commerce Admin
             </h1>
           </div>
           <nav className="flex flex-1 flex-col">

@@ -119,7 +119,7 @@ export default function NewProductPage() {
           Create New Product
         </h1>
         <p className="mt-2 text-sm text-gray-700">
-          Add a new product to your perfume store.
+          Add a new product to your store.
         </p>
       </div>
 

@@ -23,7 +23,7 @@ The admin panel uses a hybrid approach for image storage:
 1. Log in to your [Vercel Dashboard](https://vercel.com/dashboard)
 2. Navigate to the **Storage** tab
 3. Click **Create Database** and select **Blob**
-4. Give your blob store a name (e.g., `perfume-admin-images`)
+4. Give your blob store a name (e.g., `ecommerce-admin-images`)
 5. Choose your desired region (preferably close to your users)
 6. Click **Create**
 
